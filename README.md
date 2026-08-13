@@ -25,14 +25,6 @@
 
 ---
 
-<div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:050816,50:1e293b,100:7c3aed&height=220&section=header&text=LuxuryStay%20Hospitality&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Luxury%20Hotel%20%26%20Hospitality%20Management%20System&descAlignY=58&descSize=18" />
-
-</div>
-
----
-
 ## 💼 Project Category
 
 ### 🏨 Luxury Hotel & Hospitality Management System
@@ -59,7 +51,7 @@ The platform manages:
 - 🔔 Notifications
 - 👥 Staff management
 - 📊 Business analytics
-- 📈 Revenue & booking reports
+- 📈 Revenue and booking reports
 
 The application provides dedicated dashboards for different hotel roles while maintaining secure authentication and role-based access control.
 
@@ -71,7 +63,7 @@ The application provides dedicated dashboards for different hotel roles while ma
 
 Premium hotel experience with modern UI and responsive design.
 
-### 🛏️ Room Catalog & Availability
+### 🛏️ Room Catalog and Availability
 
 Browse available rooms, room types, pricing, and availability.
 
@@ -135,7 +127,7 @@ Track important activities throughout the system.
 
 Monitor hotel performance through interactive dashboards.
 
-### 📈 Revenue & Booking Reports
+### 📈 Revenue and Booking Reports
 
 Analyze revenue, reservations, bookings, and business performance.
 
@@ -159,7 +151,7 @@ Each role receives access to specific features and dashboards based on its permi
 
 ---
 
-# 🔐 Security & Authentication
+# 🔐 Security and Authentication
 
 LuxuryStay includes a secure authentication architecture with:
 
@@ -204,7 +196,7 @@ The management dashboards provide visual business insights including:
 - MongoDB
 - Mongoose
 
-## Authentication & Security
+## Authentication and Security
 
 - JWT Authentication
 - bcrypt.js
@@ -219,7 +211,7 @@ The management dashboards provide visual business insights including:
 
 # 📂 Project Structure
 
-```bash
+```text
 luxurystay-hospitality/
 │
 ├── assets/
@@ -324,3 +316,95 @@ luxurystay-hospitality/
 ├── server.ts
 ├── tsconfig.json
 └── vite.config.ts
+```
+
+---
+
+# 🏗️ Architecture Overview
+
+### Frontend
+
+React.js, TypeScript, Vite, and Tailwind CSS power the user-facing hotel management interface.
+
+### Backend
+
+Node.js and Express.js handle server-side operations and REST API endpoints.
+
+### Database
+
+MongoDB with Mongoose manages hotel, guest, reservation, room, service, payment, invoice, and staff data.
+
+### Authentication
+
+JWT-based authentication and bcrypt password hashing provide secure user access.
+
+### Role Management
+
+Role-based authorization provides different dashboards and permissions for Admin, Manager, Receptionist, Housekeeping Staff, and Guest users.
+
+### API Layer
+
+Centralized API communication is handled through the `services/api.ts` layer.
+
+### Analytics
+
+Recharts provides visual representations of revenue, bookings, room status, and business performance.
+
+---
+
+# 💼 Project Type
+
+**Full-Stack Hospitality and Hotel Management Platform**
+
+---
+
+# 🎯 Skills Demonstrated
+
+- Full-Stack Development
+- React Development
+- TypeScript Development
+- Node.js and Express.js
+- MongoDB Database Design
+- REST API Development
+- Authentication and Authorization
+- Role-Based Access Control
+- Dashboard Development
+- Hotel Management System Development
+- Data Visualization
+- Responsive UI/UX Design
+- API Integration
+- Database Management
+
+---
+
+# 📝 Portfolio Description
+
+Developed a full-stack luxury hotel and hospitality management platform that centralizes hotel operations into a single system.
+
+The application manages reservations, guests, rooms, check-in and check-out, housekeeping, maintenance, services, invoices, payments, feedback, notifications, and analytics through role-specific dashboards.
+
+Built with **React, TypeScript, Node.js, Express.js, and MongoDB** to provide a scalable and professional hospitality management experience.
+
+
+
+<div align="center">
+
+## 🏨 LuxuryStay Hospitality
+
+### Designed & Developed by [Youza Ahsan](https://github.com/youzaahsan)
+
+*Frontend Developer • UI/UX Designer*
+
+**Modern • Scalable • Interactive • User-Focused**
+
+<br/>
+
+**Built with ❤️ using**
+
+React • TypeScript • Vite • Tailwind CSS • Node.js • Express.js • MongoDB
+
+<br/>
+
+⭐ **Star this repository if you enjoyed the project**
+
+</div>
