@@ -1,0 +1,103 @@
+@import "tailwindcss";
+@import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700;900&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Playfair+Display:ital,wght@0,400;0,600;1,400;1,600&display=swap');
+
+:root {
+  --bg-cream: #F9F9F7;
+  --text-black: #0F0F0F;
+  --accent-orange: #FF3E00;
+  --border-black: #0F0F0F;
+}
+
+body {
+  margin: 0;
+  background-color: #F9F9F7;
+  color: #0F0F0F;
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+.font-serif {
+  font-family: 'Playfair Display', Georgia, serif;
+}
+
+.font-display {
+  font-family: 'Cinzel', serif;
+}
+
+/* Custom Scrollbars */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #F9F9F7;
+}
+::-webkit-scrollbar-thumb {
+  background: #0F0F0F;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #FF3E00;
+}
+
+/* Artistic flair brutalist elements */
+.art-border {
+  border: 1px solid #0F0F0F;
+}
+
+.art-border-b {
+  border-bottom: 1px solid #0F0F0F;
+}
+
+.art-border-r {
+  border-right: 1px solid #0F0F0F;
+}
+
+.art-card {
+  background-color: #FFFFFF;
+  border: 1px solid #0F0F0F;
+  transition: all 0.2s ease;
+}
+
+.art-card:hover {
+  box-shadow: 4px 4px 0px #0F0F0F;
+}
+
+.art-btn {
+  background-color: #0F0F0F;
+  color: #FFFFFF;
+  border: 1px solid #0F0F0F;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  transition: all 0.2s ease;
+}
+
+.art-btn:hover {
+  background-color: #FF3E00;
+  border-color: #FF3E00;
+  color: #FFFFFF;
+}
+
+.art-btn-outline {
+  background-color: transparent;
+  color: #0F0F0F;
+  border: 1px solid #0F0F0F;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  transition: all 0.2s ease;
+}
+
+.art-btn-outline:hover {
+  background-color: #0F0F0F;
+  color: #FFFFFF;
+}
+
+.art-badge {
+  border: 1px solid #0F0F0F;
+  text-transform: uppercase;
+  font-size: 0.65rem;
+  font-weight: 800;
+  letter-spacing: 0.15em;
+  padding: 0.25rem 0.6rem;
+}

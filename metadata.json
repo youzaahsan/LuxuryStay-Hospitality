@@ -1,0 +1,6 @@
+{
+  "name": "LuxuryStay Hospitality",
+  "description": "Complete Luxury Hotel Management System featuring reservations, room availability, check-in/out, billing & invoices, staff & guest management, housekeeping, maintenance, feedback, notifications, and analytics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
